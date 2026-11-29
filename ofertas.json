@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29T14:17:12Z",
+ "atualizadoEm": "2026-11-29T15:56:29Z",
  "calendario": {
   "SP": [
    {
@@ -1952,6 +1952,13 @@
   },
   {
    "t": "2026-11-29T14:17:12Z",
+   "spMin30": 165,
+   "poaMin30": 631,
+   "spMinIda": 163,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-11-29T15:56:29Z",
    "spMin30": 165,
    "poaMin30": 631,
    "spMinIda": 163,
