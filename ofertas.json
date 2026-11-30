@@ -1,16 +1,7 @@
 {
- "atualizadoEm": "2026-11-30T01:32:07Z",
+ "atualizadoEm": "2026-11-30T03:14:30Z",
  "calendario": {
   "SP": [
-   {
-    "data": "2026-11-29",
-    "origem": "GRU",
-    "destino": "CNF",
-    "preco": 1347,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
-   },
    {
     "data": "2026-11-30",
     "origem": "SAO",
@@ -274,15 +265,6 @@
    }
   ],
   "POA": [
-   {
-    "data": "2026-11-29",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 2678,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
    {
     "data": "2026-11-30",
     "origem": "POA",
@@ -2022,6 +2004,13 @@
   },
   {
    "t": "2026-11-30T01:32:07Z",
+   "spMin30": 165,
+   "poaMin30": 631,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-11-30T03:14:30Z",
    "spMin30": 165,
    "poaMin30": 631,
    "spMinIda": 153,
