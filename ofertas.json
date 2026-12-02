@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-02T05:19:27Z",
+ "atualizadoEm": "2026-12-02T08:40:10Z",
  "calendario": {
   "SP": [
    {
@@ -22,18 +22,18 @@
    },
    {
     "data": "2026-12-04",
-    "origem": "SAO",
-    "destino": "CNF",
-    "preco": 1446,
+    "origem": "CGH",
+    "destino": "BHZ",
+    "preco": 1933,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
    },
    {
     "data": "2026-12-05",
-    "origem": "GRU",
+    "origem": "SAO",
     "destino": "CNF",
-    "preco": 958,
+    "preco": 1305,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -49,7 +49,7 @@
    },
    {
     "data": "2026-12-07",
-    "origem": "GRU",
+    "origem": "SAO",
     "destino": "CNF",
     "preco": 1917,
     "cia": "Azul",
@@ -58,9 +58,9 @@
    },
    {
     "data": "2026-12-08",
-    "origem": "CGH",
+    "origem": "GRU",
     "destino": "CNF",
-    "preco": 1351,
+    "preco": 1152,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -76,9 +76,9 @@
    },
    {
     "data": "2026-12-10",
-    "origem": "SAO",
-    "destino": "BHZ",
-    "preco": 539,
+    "origem": "GRU",
+    "destino": "CNF",
+    "preco": 1525,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -86,8 +86,8 @@
    {
     "data": "2026-12-11",
     "origem": "SAO",
-    "destino": "CNF",
-    "preco": 848,
+    "destino": "BHZ",
+    "preco": 1043,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -103,9 +103,9 @@
    },
    {
     "data": "2026-12-13",
-    "origem": "SAO",
-    "destino": "BHZ",
-    "preco": 724,
+    "origem": "GRU",
+    "destino": "CNF",
+    "preco": 848,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -121,18 +121,18 @@
    },
    {
     "data": "2026-12-15",
-    "origem": "GRU",
+    "origem": "CGH",
     "destino": "CNF",
-    "preco": 765,
+    "preco": 626,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
    },
    {
     "data": "2026-12-16",
-    "origem": "GRU",
+    "origem": "SAO",
     "destino": "CNF",
-    "preco": 676,
+    "preco": 897,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -140,7 +140,7 @@
    {
     "data": "2026-12-17",
     "origem": "SAO",
-    "destino": "CNF",
+    "destino": "BHZ",
     "preco": 781,
     "cia": "Azul",
     "fonte": "Azul",
@@ -148,7 +148,7 @@
    },
    {
     "data": "2026-12-18",
-    "origem": "SAO",
+    "origem": "GRU",
     "destino": "BHZ",
     "preco": 823,
     "cia": "Azul",
@@ -158,7 +158,7 @@
    {
     "data": "2026-12-19",
     "origem": "SAO",
-    "destino": "BHZ",
+    "destino": "CNF",
     "preco": 781,
     "cia": "Azul",
     "fonte": "Azul",
@@ -194,7 +194,7 @@
    {
     "data": "2026-12-23",
     "origem": "SAO",
-    "destino": "CNF",
+    "destino": "BHZ",
     "preco": 401,
     "cia": "Azul",
     "fonte": "Azul",
@@ -268,6 +268,15 @@
     "origem": "GRU",
     "destino": "CNF",
     "preco": 266,
+    "cia": "Azul",
+    "fonte": "Azul",
+    "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
+   },
+   {
+    "data": "2027-01-01",
+    "origem": "SAO",
+    "destino": "CNF",
+    "preco": 221,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -877,13 +886,6 @@
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-22T14:06:41Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-22T14:57:34Z",
    "spMin30": 180,
@@ -2048,6 +2050,13 @@
   },
   {
    "t": "2026-12-02T05:19:27Z",
+   "spMin30": 165,
+   "poaMin30": 514,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-02T08:40:10Z",
    "spMin30": 165,
    "poaMin30": 514,
    "spMinIda": 153,
