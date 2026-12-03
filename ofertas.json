@@ -1,16 +1,7 @@
 {
- "atualizadoEm": "2026-12-03T02:36:39Z",
+ "atualizadoEm": "2026-12-03T05:24:02Z",
  "calendario": {
   "SP": [
-   {
-    "data": "2026-12-02",
-    "origem": "SAO",
-    "destino": "BHZ",
-    "preco": 1477,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
-   },
    {
     "data": "2026-12-03",
     "origem": "CGH",
@@ -283,15 +274,6 @@
    }
   ],
   "POA": [
-   {
-    "data": "2026-12-02",
-    "origem": "POA",
-    "destino": "BHZ",
-    "preco": 2678,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
    {
     "data": "2026-12-03",
     "origem": "POA",
@@ -695,19 +677,6 @@
   },
   {
    "rota": "POA",
-   "cia": "LATAM",
-   "origem": "POA",
-   "destino": "CNF",
-   "ida": "2026-12-02",
-   "volta": "2026-12-07",
-   "tipo": "idaevolta",
-   "direto": false,
-   "preco": 860,
-   "fonte": "Mundi",
-   "url": "https://www.mundi.com.br/voos/Porto-Alegre-Salgado-Filho-POA/Belo-Horizonte-Confins-CNF.ksp"
-  },
-  {
-   "rota": "POA",
    "cia": "Azul",
    "origem": "POA",
    "destino": "CNF",
@@ -874,16 +843,22 @@
    "preco": 241,
    "fonte": "Azul",
    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
+  },
+  {
+   "rota": "POA",
+   "cia": "Azul",
+   "origem": "POA",
+   "destino": "CNF",
+   "ida": "2027-06-23",
+   "volta": null,
+   "tipo": "ida",
+   "direto": false,
+   "preco": 241,
+   "fonte": "Azul",
+   "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-22T21:53:53Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-22T22:53:58Z",
    "spMin30": 180,
@@ -2048,6 +2023,13 @@
   },
   {
    "t": "2026-12-03T02:36:39Z",
+   "spMin30": 165,
+   "poaMin30": 514,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-03T05:24:02Z",
    "spMin30": 165,
    "poaMin30": 514,
    "spMinIda": 153,
