@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T14:27:37Z",
+ "atualizadoEm": "2026-12-03T17:13:18Z",
  "calendario": {
   "SP": [
    {
@@ -122,7 +122,7 @@
    {
     "data": "2026-12-16",
     "origem": "GRU",
-    "destino": "CNF",
+    "destino": "BHZ",
     "preco": 795,
     "cia": "Azul",
     "fonte": "Azul",
@@ -194,7 +194,7 @@
    {
     "data": "2026-12-24",
     "origem": "CGH",
-    "destino": "BHZ",
+    "destino": "CNF",
     "preco": 391,
     "cia": "Azul",
     "fonte": "Azul",
@@ -850,13 +850,6 @@
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-23T03:06:38Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-23T04:20:09Z",
    "spMin30": 180,
@@ -2021,6 +2014,13 @@
   },
   {
    "t": "2026-12-03T14:27:37Z",
+   "spMin30": 165,
+   "poaMin30": 545,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-03T17:13:18Z",
    "spMin30": 165,
    "poaMin30": 545,
    "spMinIda": 153,
