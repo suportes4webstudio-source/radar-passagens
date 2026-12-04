@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T09:25:20Z",
+ "atualizadoEm": "2026-12-04T11:11:50Z",
  "calendario": {
   "SP": [
    {
@@ -212,7 +212,7 @@
    {
     "data": "2026-12-27",
     "origem": "GRU",
-    "destino": "CNF",
+    "destino": "BHZ",
     "preco": 624,
     "cia": "Azul",
     "fonte": "Azul",
@@ -351,15 +351,6 @@
     "origem": "POA",
     "destino": "CNF",
     "preco": 1600,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
-    "data": "2026-12-14",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 2108,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -823,13 +814,6 @@
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-23T17:13:01Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-23T18:10:59Z",
    "spMin30": 180,
@@ -1994,6 +1978,13 @@
   },
   {
    "t": "2026-12-04T09:25:20Z",
+   "spMin30": 165,
+   "poaMin30": 545,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-04T11:11:50Z",
    "spMin30": 165,
    "poaMin30": 545,
    "spMinIda": 153,
