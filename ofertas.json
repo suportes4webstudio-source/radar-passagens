@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-04T16:14:30Z",
+ "atualizadoEm": "2026-12-04T17:19:00Z",
  "calendario": {
   "SP": [
    {
@@ -323,7 +323,7 @@
     "data": "2026-12-08",
     "origem": "POA",
     "destino": "CNF",
-    "preco": 2471,
+    "preco": 2341,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -332,7 +332,7 @@
     "data": "2026-12-09",
     "origem": "POA",
     "destino": "BHZ",
-    "preco": 2172,
+    "preco": 2494,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -351,15 +351,6 @@
     "origem": "POA",
     "destino": "BHZ",
     "preco": 1946,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
-    "data": "2026-12-13",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 1600,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -722,6 +713,19 @@
    "cia": "Azul",
    "origem": "POA",
    "destino": "CNF",
+   "ida": "2026-12-24",
+   "volta": null,
+   "tipo": "ida",
+   "direto": false,
+   "preco": 884,
+   "fonte": "Azul",
+   "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
+  },
+  {
+   "rota": "POA",
+   "cia": "Azul",
+   "origem": "POA",
+   "destino": "CNF",
    "ida": "2027-02-25",
    "volta": null,
    "tipo": "ida",
@@ -807,29 +811,9 @@
    "preco": 241,
    "fonte": "Azul",
    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-  },
-  {
-   "rota": "POA",
-   "cia": "Azul",
-   "origem": "POA",
-   "destino": "CNF",
-   "ida": "2027-06-23",
-   "volta": null,
-   "tipo": "ida",
-   "direto": false,
-   "preco": 241,
-   "fonte": "Azul",
-   "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-23T21:02:08Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-23T22:00:38Z",
    "spMin30": 180,
@@ -1994,6 +1978,13 @@
   },
   {
    "t": "2026-12-04T16:14:30Z",
+   "spMin30": 165,
+   "poaMin30": 855,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-04T17:19:00Z",
    "spMin30": 165,
    "poaMin30": 855,
    "spMinIda": 153,
