@@ -1,16 +1,7 @@
 {
- "atualizadoEm": "2026-12-04T01:23:23Z",
+ "atualizadoEm": "2026-12-04T03:45:26Z",
  "calendario": {
   "SP": [
-   {
-    "data": "2026-12-03",
-    "origem": "GRU",
-    "destino": "CNF",
-    "preco": 1880,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
-   },
    {
     "data": "2026-12-04",
     "origem": "GRU",
@@ -823,13 +814,6 @@
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-23T11:16:23Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-23T12:16:13Z",
    "spMin30": 180,
@@ -1994,6 +1978,13 @@
   },
   {
    "t": "2026-12-04T01:23:23Z",
+   "spMin30": 165,
+   "poaMin30": 855,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-04T03:45:26Z",
    "spMin30": 165,
    "poaMin30": 855,
    "spMinIda": 153,
