@@ -1,21 +1,21 @@
 {
- "atualizadoEm": "2026-12-04T11:11:50Z",
+ "atualizadoEm": "2026-12-04T12:17:50Z",
  "calendario": {
   "SP": [
    {
     "data": "2026-12-04",
     "origem": "GRU",
-    "destino": "CNF",
-    "preco": 1964,
+    "destino": "BHZ",
+    "preco": 2171,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
    },
    {
     "data": "2026-12-05",
-    "origem": "GRU",
-    "destino": "CNF",
-    "preco": 1964,
+    "origem": "CGH",
+    "destino": "BHZ",
+    "preco": 1990,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -40,9 +40,9 @@
    },
    {
     "data": "2026-12-08",
-    "origem": "GRU",
-    "destino": "CNF",
-    "preco": 1152,
+    "origem": "SAO",
+    "destino": "BHZ",
+    "preco": 1917,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -51,7 +51,7 @@
     "data": "2026-12-09",
     "origem": "CGH",
     "destino": "BHZ",
-    "preco": 1782,
+    "preco": 2197,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -67,9 +67,9 @@
    },
    {
     "data": "2026-12-11",
-    "origem": "SAO",
+    "origem": "GRU",
     "destino": "CNF",
-    "preco": 1119,
+    "preco": 1525,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -78,7 +78,7 @@
     "data": "2026-12-12",
     "origem": "GRU",
     "destino": "BHZ",
-    "preco": 1119,
+    "preco": 1381,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -86,8 +86,8 @@
    {
     "data": "2026-12-13",
     "origem": "GRU",
-    "destino": "CNF",
-    "preco": 848,
+    "destino": "BHZ",
+    "preco": 973,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -96,16 +96,16 @@
     "data": "2026-12-14",
     "origem": "CGH",
     "destino": "CNF",
-    "preco": 1116,
+    "preco": 1039,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
    },
    {
     "data": "2026-12-15",
-    "origem": "GRU",
-    "destino": "CNF",
-    "preco": 765,
+    "origem": "CGH",
+    "destino": "BHZ",
+    "preco": 791,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -150,7 +150,7 @@
     "data": "2026-12-20",
     "origem": "SAO",
     "destino": "BHZ",
-    "preco": 795,
+    "preco": 897,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -202,8 +202,8 @@
    },
    {
     "data": "2026-12-26",
-    "origem": "SAO",
-    "destino": "CNF",
+    "origem": "GRU",
+    "destino": "BHZ",
     "preco": 624,
     "cia": "Azul",
     "fonte": "Azul",
@@ -212,7 +212,7 @@
    {
     "data": "2026-12-27",
     "origem": "GRU",
-    "destino": "BHZ",
+    "destino": "CNF",
     "preco": 624,
     "cia": "Azul",
     "fonte": "Azul",
@@ -230,7 +230,7 @@
    {
     "data": "2026-12-29",
     "origem": "GRU",
-    "destino": "CNF",
+    "destino": "BHZ",
     "preco": 624,
     "cia": "Azul",
     "fonte": "Azul",
@@ -257,16 +257,25 @@
    {
     "data": "2027-01-01",
     "origem": "SAO",
-    "destino": "CNF",
-    "preco": 221,
+    "destino": "BHZ",
+    "preco": 366,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
    },
    {
     "data": "2027-01-02",
-    "origem": "GRU",
-    "destino": "BHZ",
+    "origem": "SAO",
+    "destino": "CNF",
+    "preco": 375,
+    "cia": "Azul",
+    "fonte": "Azul",
+    "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
+   },
+   {
+    "data": "2027-01-03",
+    "origem": "SAO",
+    "destino": "CNF",
     "preco": 375,
     "cia": "Azul",
     "fonte": "Azul",
@@ -277,7 +286,7 @@
    {
     "data": "2026-12-04",
     "origem": "POA",
-    "destino": "BHZ",
+    "destino": "CNF",
     "preco": 2678,
     "cia": "Azul",
     "fonte": "Azul",
@@ -311,6 +320,15 @@
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
    },
    {
+    "data": "2026-12-08",
+    "origem": "POA",
+    "destino": "CNF",
+    "preco": 2471,
+    "cia": "Azul",
+    "fonte": "Azul",
+    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
+   },
+   {
     "data": "2026-12-09",
     "origem": "POA",
     "destino": "BHZ",
@@ -329,15 +347,6 @@
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
    },
    {
-    "data": "2026-12-11",
-    "origem": "POA",
-    "destino": "BHZ",
-    "preco": 1624,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
     "data": "2026-12-12",
     "origem": "POA",
     "destino": "BHZ",
@@ -351,6 +360,15 @@
     "origem": "POA",
     "destino": "CNF",
     "preco": 1600,
+    "cia": "Azul",
+    "fonte": "Azul",
+    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
+   },
+   {
+    "data": "2026-12-14",
+    "origem": "POA",
+    "destino": "CNF",
+    "preco": 2108,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -377,7 +395,7 @@
     "data": "2026-12-19",
     "origem": "POA",
     "destino": "CNF",
-    "preco": 1370,
+    "preco": 1946,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -387,6 +405,15 @@
     "origem": "POA",
     "destino": "CNF",
     "preco": 1370,
+    "cia": "Azul",
+    "fonte": "Azul",
+    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
+   },
+   {
+    "data": "2026-12-21",
+    "origem": "POA",
+    "destino": "CNF",
+    "preco": 1141,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -404,7 +431,7 @@
     "data": "2026-12-23",
     "origem": "POA",
     "destino": "CNF",
-    "preco": 884,
+    "preco": 1141,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -419,28 +446,10 @@
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
    },
    {
-    "data": "2026-12-27",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 1293,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
     "data": "2026-12-29",
     "origem": "POA",
     "destino": "CNF",
     "preco": 966,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
-    "data": "2026-12-30",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 545,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -814,13 +823,6 @@
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-23T18:10:59Z",
-   "spMin30": 180,
-   "poaMin30": 855,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-23T19:13:08Z",
    "spMin30": 180,
@@ -1987,6 +1989,13 @@
    "t": "2026-12-04T11:11:50Z",
    "spMin30": 165,
    "poaMin30": 545,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-04T12:17:50Z",
+   "spMin30": 165,
+   "poaMin30": 855,
    "spMinIda": 153,
    "poaMinIda": 226
   }
