@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-05T15:57:36Z",
+ "atualizadoEm": "2026-12-05T17:00:24Z",
  "calendario": {
   "SP": [
    {
@@ -14,8 +14,8 @@
    {
     "data": "2026-12-06",
     "origem": "GRU",
-    "destino": "CNF",
-    "preco": 2171,
+    "destino": "BHZ",
+    "preco": 1964,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-são-paulo-para-belo-horizonte"
@@ -265,8 +265,8 @@
    },
    {
     "data": "2027-01-03",
-    "origem": "SAO",
-    "destino": "BHZ",
+    "origem": "GRU",
+    "destino": "CNF",
     "preco": 374,
     "cia": "Azul",
     "fonte": "Azul",
@@ -341,7 +341,7 @@
     "data": "2026-12-12",
     "origem": "POA",
     "destino": "BHZ",
-    "preco": 1946,
+    "preco": 1671,
     "cia": "Azul",
     "fonte": "Azul",
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
@@ -392,25 +392,7 @@
     "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
    },
    {
-    "data": "2026-12-20",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 1370,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
     "data": "2026-12-21",
-    "origem": "POA",
-    "destino": "CNF",
-    "preco": 1141,
-    "cia": "Azul",
-    "fonte": "Azul",
-    "url": "https://passagens.voeazul.com.br/pt/voos-de-porto-alegre-para-belo-horizonte"
-   },
-   {
-    "data": "2026-12-22",
     "origem": "POA",
     "destino": "CNF",
     "preco": 1141,
@@ -823,13 +805,6 @@
   }
  ],
  "historico": [
-  {
-   "t": "2026-11-24T21:06:14Z",
-   "spMin30": 180,
-   "poaMin30": 797,
-   "spMinIda": 180,
-   "poaMinIda": 303
-  },
   {
    "t": "2026-11-24T22:08:46Z",
    "spMin30": 180,
@@ -1994,6 +1969,13 @@
   },
   {
    "t": "2026-12-05T15:57:36Z",
+   "spMin30": 165,
+   "poaMin30": 855,
+   "spMinIda": 153,
+   "poaMinIda": 226
+  },
+  {
+   "t": "2026-12-05T17:00:24Z",
    "spMin30": 165,
    "poaMin30": 855,
    "spMinIda": 153,
